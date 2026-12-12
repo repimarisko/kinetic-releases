@@ -1,6 +1,6 @@
 cask "kinetic" do
-  version "1.6.0"
-  sha256 "0afb63a60c99fff21254a80c37e732376055c7e14bc0b07e8ff4f5a765ccdf55"
+  version "1.7.0"
+  sha256 "181123fabb485372cdf1a2dddd24cf4b3303bd7910b7909853a62223c97803e8"
 
   url "https://github.com/repimarisko/kinetic-releases/releases/download/v#{version}/KINETIC_#{version}_aarch64.dmg",
       verified: "github.com/repimarisko/kinetic-releases/"
